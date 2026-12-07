@@ -6,6 +6,8 @@ This project uses machine learning to predict whether an employee will leave the
 
 ![Python](https://img.shields.io/badge/Python-3-blue) ![pandas](https://img.shields.io/badge/pandas-data%20wrangling-150458) ![scikit--learn](https://img.shields.io/badge/scikit--learn-modelling-F7931E) ![XGBoost](https://img.shields.io/badge/XGBoost-champion%20model-189AB4)
 
+Preview of Jupyter Notebook >>> [![View notebook on nbviewer](https://img.shields.io/badge/view%20notebook-nbviewer-orange)](https://nbviewer.org/github/DhiakkTheCoder/salifort-employee-retention/blob/main/Salifort_Motors_employee_retention.ipynb)
+
 ---
 
 ## Business problem
